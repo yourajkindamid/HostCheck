@@ -1,0 +1,2 @@
+# pid=481 stall=1.5s run=0.1s cycles=1 delay=0s
+inject=SIGSTOP cycle=1 start=1797277640.117092771 end=1797277641.623939184 requested_stall_s=1.5

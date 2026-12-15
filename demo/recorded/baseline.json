@@ -1,0 +1,15 @@
+{
+  "format": "hostcheck-gap-baseline/1",
+  "freq": 1000000000,
+  "n_windows": 80,
+  "max_gap": {
+    "p50": 37153,
+    "p99": 1614419,
+    "max": 1614419
+  },
+  "wake_late": {
+    "p50": 223485,
+    "p99": 462491,
+    "max": 462491
+  }
+}
